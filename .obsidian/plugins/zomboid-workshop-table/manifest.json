@@ -1,0 +1,9 @@
+{
+  "id": "zomboid-workshop-table",
+  "name": "Zomboid Workshop Table",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Preenche a tabela de mods de Project Zomboid a partir de links do Steam Workshop.",
+  "author": "Local",
+  "isDesktopOnly": false
+}
