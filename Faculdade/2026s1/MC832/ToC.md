@@ -26,7 +26,7 @@ tags:
 - Internetworking with TCP/IP Volume One, by Douglas E. Comer; Pearson, 6th Edition (2013)
 # Planejamento:
 [[Faculdade/2026s1/MC832/Lista-1]]
-[[Lista-2]]
+[[Faculdade/2026s1/MC832/Lista-2]]
 [[Lista-3]]
 # Aulas:
 [[Transport-Layer]] 
